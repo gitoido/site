@@ -3,8 +3,8 @@ title: Available rules
 description: The list of rules that can be used to control riding
 category: Conditional Riding
 order: 2
-version: 0.2.0
-lastModified: 2026-10-26
+version: 0.2.2
+lastModified: 2026-12-07
 image: ""
 imageAlt: ""
 hideCoverImage: true
@@ -100,11 +100,29 @@ date: 2026-04-17
 }
 ```
 * `move` - The move name
-* The check fails if pokemon doesn't know that move
+* The check fails if pokemon doesn't have that move in current moveset
 ## Has move with elemental type
 ```json
 {
 	"variant": "has_move_type",
+	"type": "flying"
+}
+```
+* `type` - The move type
+* The check fails if pokemon doesn't have move with that elemental type in current moveset
+## Has benched move *v0.2.2+*
+```json
+{
+	"variant": "has_benched_move",
+	"move": "rollout"
+}
+```
+* `move` - The move name
+* The check fails if pokemon doesn't know that move
+## Has move with elemental type *v0.2.2+*
+```json
+{
+	"variant": "has_benched_move_type",
 	"type": "flying"
 }
 ```
