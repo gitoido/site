@@ -119,7 +119,7 @@ date: 2026-04-17
 ```
 * `move` - The move name
 * The check fails if pokemon doesn't know that move
-## Has move with elemental type *v0.2.2+*
+## Has benched move with elemental type *v0.2.2+*
 ```json
 {
 	"variant": "has_benched_move_type",
